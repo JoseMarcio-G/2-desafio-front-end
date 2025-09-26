@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+ width: 100%;
+ min-height: 100vh;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ background-color: hsl(47, 88%, 63%);
+}
+.card-main {
+  width: 90%;
+  height: auto;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #fff;
+  border-radius: 10px;
+  border: solid 1px black;
+  box-shadow: 7px 4px 0 0 black; 
+}
+.img-card-main {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.img-main {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.conteudo-textos {
+  width: 100%;
+  height: auto;
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 13px;
+}
+.status {
+  background-color: hsl(47, 88%, 63%);
+  width: 80px;
+  height: 30px;
+  border-radius: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.status-text {
+ font-size: 14px;
+ font-weight: 700;
+ font-family: "Figtree", sans-serif;  
+ font-style: normal;
+}
+.parag-1 {
+  font-size: 16px;
+  color: hsl(0, 0%, 7%);
+}
+.parag-2 {
+  color: hsl(0, 0%, 42%);
+}
+.h1-text {
+ font-family: "Figtree", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  transition: all 0.3s ease;
+}
+.h1-text:hover {
+  color: hsl(47, 88%, 63%);
+}
+.conteudo-de-perfil {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.img-perfil {
+  height: 25px;
+  width: 25px;
+}
+.nome-perfil {
+  font-size: 14px;
+  font-family: "Figtree", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
